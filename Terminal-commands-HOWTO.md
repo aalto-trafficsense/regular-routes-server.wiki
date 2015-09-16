@@ -9,8 +9,7 @@ How to run interactive psql client?
     psql -h 127.0.0.1 -U regularroutes -W -d regularroutes
 
 What is DB password?
-
-  check regularroutes.json file at Google Drive 
+* check regularroutes.json file at Google Drive 
 
 How to check table schema?
 
