@@ -28,7 +28,7 @@ How to copy data from device_data table into a test table?
     CREATE TABLE test (LIKE device_data);
     INSERT INTO test SELECT * FROM device_data WHERE device_id > 75;
 
-How to copy test data back to device table?
+How to copy test data back to the device_data table?
 
     INSERT INTO device_data SELECT * FROM test
 
