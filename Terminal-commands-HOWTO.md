@@ -1,9 +1,13 @@
 Q: How to view error and access logs
+
 A:
+
     less /var/log/nginx/error.log
     less /var/log/nginx/access.log
     less /var/log/postgresql/postgresql-9.4-main.log
+
 Q: How to run interactive psql client?
+
 A: 
     psql -h 127.0.0.1 -U regularroutes -W -d regularroutes
 Q: What is DB password?
