@@ -22,3 +22,13 @@ How to list all tables in the current database?
 How to insert test data into device_data table?
 
     INSERT INTO device_data (device_id, coordinate, accuracy, time, waypoint_id) VALUES (1, ST_Point(60.15498, 24.750289), 42.375, '2014-11-19 10:39:55.239000', 247486601550);
+
+How to copy data from device_data table into a test table?
+
+    CREATE TABLE test (LIKE device_data);
+    INSERT INTO test SELECT * FROM device_data WHERE device_id > 75;
+
+How to copy test data back to device table?
+
+    INSERT INTO device_data SELECT * FROM test
+
