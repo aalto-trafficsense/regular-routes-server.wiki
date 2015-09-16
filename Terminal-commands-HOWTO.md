@@ -12,7 +12,8 @@ What is DB password?
 
   check regularroutes.json file at Google Drive 
 
-How to check table schema? 
+How to check table schema?
+
     \d device_data
 
 How to list all tables in the current database? 
