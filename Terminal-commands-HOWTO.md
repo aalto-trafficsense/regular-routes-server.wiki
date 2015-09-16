@@ -1,4 +1,4 @@
-How to view error and access logs
+**How to view error and access logs?**
 
     less /var/log/nginx/error.log
     less /var/log/nginx/access.log
