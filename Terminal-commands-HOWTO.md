@@ -38,3 +38,6 @@ How to copy test data back to the device_data table?
 
     INSERT INTO device_data SELECT * FROM test
 
+How to run sql script from psql?
+
+    \i file.sql
