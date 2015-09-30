@@ -34,6 +34,8 @@ How to dump the test table, move it to development server, and restore it into a
     scp test-<date>.tar <user>@regularroutes-test.niksula.hut.fi:
     pg_restore -h 127.0.0.1 -U regularroutes -W -d regularroutes -F t -t test test-<date>.tar
 
+Please note that the tables that will be restored may need to be dropped first (in the dependency order: independent first) and then the tables need to be restored in the opposite order (e.g., users, devices, and device_data).
+
 How to copy test data back to the device_data table?
 
     INSERT INTO device_data SELECT * FROM test
