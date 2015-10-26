@@ -8,8 +8,10 @@ How to run interactive psql client?
 
     psql -h 127.0.0.1 -U regularroutes -W -d regularroutes
 
-What is DB password?
-* check regularroutes.json file at Google Drive 
+What is the DB password?
+* originally generated during server (devops) setup
+* should be found in the regularroutes-xxxx.json files on the server
+* [TrafficSense project participants: a copy of the regularroutes.json-file is also on the project drive]
 
 How to check table schema?
 
@@ -31,7 +33,7 @@ How to copy data from device_data table into a test table?
 How to dump the test table, move it to development server, and restore it into a corresponding test table?
 
     pg_dump -h 127.0.0.1 -U regularroutes -W -d regularroutes -F t -t test > test-<date>.tar
-    scp test-<date>.tar <user>@regularroutes-test.niksula.hut.fi:
+    scp test-<date>.tar <user>@address.of.server:.
     pg_restore -h 127.0.0.1 -U regularroutes -W -d regularroutes -F t -t test test-<date>.tar
 
 Please note that the tables that will be restored may need to be dropped first (in the dependency order: independent first) and then the tables need to be restored in the opposite order (e.g., users, devices, and device_data).
@@ -40,6 +42,6 @@ How to copy test data back to the device_data table?
 
     INSERT INTO device_data SELECT * FROM test
 
-How to run sql script from psql?
+How to run an sql script from psql?
 
     \i file.sql
