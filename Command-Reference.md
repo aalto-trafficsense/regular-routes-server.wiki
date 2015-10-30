@@ -1,0 +1,29 @@
+# Command Reference
+
+The REST api commands available on the _regular-routes-server_ are:
+
+* `/api/visualize/<device_id>`: Show the routes of <device_id> on a map. The date is selected by a date picker.
+
+The colors of route points are based on the detected activity as follows:
+
+    ON_BICYCLE: green
+    ON_FOOT: lime
+    IN_VEHICLE: red
+    TILTING: blue
+    STILL: white
+    UNKNOWN: gray
+    Unrecognized activity: black
+
+* `/api/maintenance/duplicates`: Remove duplicate points from device_data. Reports the number of duplicates removed. Executed daily as a cronjob by the default installation.
+ 
+* `/api/maintenance/snapping`: Snaps new GPS points from device_data to closest waypoints. Reports the number of points snapped. Executed daily as a cronjob by the default installation.
+
+* `/api/csv/`: Return device_data in CSV format. _Warning: Can get pretty large!_
+
+* `/api/csv/<page>`: Return the specified <page> (number) of the device_data in CSV format.
+
+* `/api/csv/waypoints`: Return the waypoints database (id, longitude, latitude) in CSV format.
+
+Prefix all commands with `http://address.of.server`.
+
+The server commands used exclusively by the mobile client are excluded from the list.
