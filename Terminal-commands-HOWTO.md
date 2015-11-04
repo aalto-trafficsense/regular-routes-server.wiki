@@ -37,11 +37,24 @@ How to dump the test table, move it to the development server, and restore it in
     scp test-<date>.tar <user>@address.of.server:.
     pg_restore -h 127.0.0.1 -U regularroutes -W -d regularroutes -F t -t test test-<date>.tar
 
-Please note that the tables that will be restored may need to be dropped first (in the dependency order: independent first) and then the tables need to be restored in the opposite order (e.g., users, devices, and device_data).
+_Note1: Tables that will be restored may need to be dropped first (in the dependency order: independent first) and then the tables need to be restored in the opposite order (e.g., users, devices, and device_data)._
+
+_Note2: The restore-command above may not restore indexes and sequences to the table. Please check and if necessary, add the missing structures with the script from [sql_admin](https://github.com/aalto-trafficsense/regular-routes-server/tree/master/sql_admin). Please check the alternative restoration method below._
 
 How to copy test data back to the device_data table?
 
     INSERT INTO device_data SELECT * FROM test
+
+How to set up a blank database?
+
+Follow the instructions in [sql_admin](https://github.com/aalto-trafficsense/regular-routes-server/tree/master/sql_admin).
+
+How to restore backups into a blank database (without chef)?
+
+    psql> CREATE ROLE regularroutes WITH LOGIN PASSWORD 'qwerty';
+    psql> CREATE EXTENSION postgis;
+    psql> CREATE TYPE activity_type_enum AS ENUM ('IN_VEHICLE', 'ON_BICYCLE', 'ON_FOOT', 'RUNNING', 'STILL', 'TILTING', 'UNKNOWN', 'WALKING');
+    $ pg_restore -d postgres test-<date>.tar
 
 How to run an sql script from psql?
 
