@@ -59,3 +59,9 @@ How to restore backups into a blank database (without chef)?
 How to run an sql script from psql?
 
     \i file.sql
+
+How to show the contents of an enum type? 
+
+    \dT+ activity_type_enum
+
+
