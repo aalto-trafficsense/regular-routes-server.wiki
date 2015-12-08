@@ -41,9 +41,9 @@ How to dump the test table, move it to the development server, and restore it in
     scp test-<date>.tar <user>@address.of.server:.
     pg_restore -h 127.0.0.1 -U regularroutes -W -d regularroutes -F t -t test test-<date>.tar
 
-_Note1: Tables that will be restored may need to be dropped first (in the dependency order: independent first) and then the tables need to be restored in the opposite order (e.g., users, devices, and device_data)._
+> Note1: Tables that will be restored may need to be dropped first (in the dependency order: independent first) and then the tables need to be restored in the opposite order (e.g., users, devices, and device_data).
 
-_Note2: The restore-command above may not restore indexes and sequences to the table. Please check and if necessary, add the missing structures with the script from [sql_admin](https://github.com/aalto-trafficsense/regular-routes-server/tree/master/sql_admin). Please check the alternative restoration method below._
+> Note2: The restore-command above may not restore indexes and sequences to the table. Please check and if necessary, add the missing structures with the script from [sql_admin](https://github.com/aalto-trafficsense/regular-routes-server/tree/master/sql_admin). Please check the alternative restoration method below.
 
 How to copy test data back to the device_data table?
 
