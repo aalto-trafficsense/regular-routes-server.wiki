@@ -1,4 +1,4 @@
-## Generic commands
+### Generic commands
 
 How to view logs?
 
@@ -7,7 +7,7 @@ How to view logs?
     less /var/log/nginx/access.log
     less /var/log/postgresql/postgresql-9.4-main.log
 
-## Database related
+### Database related
 
 How to run an interactive psql client?
 
@@ -68,5 +68,5 @@ How to show the contents of an enum type?
 
     \dT+ activity_type_enum
 
-## Virtualenv
+### Virtualenv
 
