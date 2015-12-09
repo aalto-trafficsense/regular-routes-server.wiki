@@ -70,13 +70,17 @@ How to show the contents of an enum type?
 
 ### Virtualenv
 
-How to activate virtualenv?
+How to activate virtual environment (in this case named virtualenv)?
 
     cd /opt/regularroutes
     sudo source virtualenv/bin/activate
 
 > The name of the current virtual environment will now appear on the left of the prompt (e.g. (venv)Your-Computer:your_project UserName$) to let you know that it’s active. From now on, any package that you install using pip will be placed in the venv folder, isolated from the global Python installation.
 
-How to deactivate virtualenv?
+How to deactivate virtual environment?
 
     deactivate
+
+How to delete a virtual environment?
+
+    rm -rf virtualenv
