@@ -2,7 +2,10 @@
 
 How to view logs?
 
-    less /var/log/upstart/regularroutes.log
+    less /var/log/upstart/regularroutes-api.log
+    less /var/log/upstart/regularroutes-site.log
+    less /var/log/upstart/regularroutes-scheduler.log
+    less /var/log/upstart/regularroutes-dev.log
     less /var/log/nginx/error.log
     less /var/log/nginx/access.log
     less /var/log/postgresql/postgresql-9.4-main.log
