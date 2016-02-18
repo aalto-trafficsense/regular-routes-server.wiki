@@ -71,6 +71,14 @@ How to show the contents of an enum type?
 
     \dT+ activity_type_enum
 
+Delete mass transit data older than 7 days:
+
+    delete from mass_transit_data where time < now() - interval '7 days' ;
+
+Reclaim unused space (needs to be done after delete to get some space):
+
+    vacuum ;
+
 ### Virtualenv
 
 How to activate virtual environment (in this case named virtualenv)?
