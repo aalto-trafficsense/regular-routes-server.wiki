@@ -1,6 +1,62 @@
 ### apscheduler
 Used for fetching mass transit data from the HSL API and for running the daily filtering and user statistics.
 
-
 ### svgwrite
-used for SVG generation
+Used for SVG generation for energy certificate.
+
+### Flask (0.10.1)
+
+### Flask-SQLAlchemy (2.0)
+SQL connectivity.
+
+### GeoAlchemy2 (0.2.4)
+
+### Flask-KVSession
+Session management. Used in Google sign-in (0.6.2).
+
+### simplekv
+Session management. Used in Google sign-in (0.9.2).
+
+### psycopg2 (2.6)
+
+### pyOpenSSL (0.14)
+
+### joblib (0.8.3)
+
+## Google sign-in
+
+### Jinja2
+Used in Google sign-in (2.6).
+
+### Werkzeug
+Used in Google sign-in (0.8.3).
+
+### google-api-python-client
+Used in Google sign-in (1.3.1).
+
+### httplib2
+Used in Google sign-in (0.9.1).
+
+### itsdangerous
+Used in Google sign-in (0.17).
+
+### python-gflags
+Used in Google sign-in (2.0).
+
+### wsgiref
+Used in Google sign-in (0.1.2).
+
+## Prediction
+
+### numpy
+Used in prediction (1.9.2).
+
+### scipy
+Used in prediction (0.9.0).
+
+### sklearn
+Used in prediction (do not insert a version number!).
+
+### geopy
+Used in prediction (1.11.0).
+
