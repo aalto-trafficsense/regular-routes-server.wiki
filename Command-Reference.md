@@ -1,5 +1,7 @@
 # Command Reference
 
+Prefix all commands with `http://address.of.server`. The server commands used exclusively by the mobile client are excluded from the list.
+
 The REST api commands available on the _regular-routes-server_ are:
 
 * `/api/maintenance/duplicates`: Remove duplicate points from device_data. Reports the number of duplicates removed. Executed daily as a cronjob by the default installation.
@@ -12,13 +14,16 @@ Additional commands on the dev path (since Jan 7th 2016) are:
 
 The colors of route points are based on the detected activity as follows:
 
-    ON_BICYCLE: green
-    ON_FOOT: lime
-    IN_VEHICLE: red
+    ON_BICYCLE: green (#008c58)
+    ON_FOOT / WALKING: green (#20ac29)
+    RUNNING: green (#add500)
+    IN_VEHICLE: red (#dd0020)
     TILTING: blue
     STILL: white
     UNKNOWN: gray
     Unrecognized activity: black
+
+* `/dev/predict/<device_id>`: Show the 5-, 15- and 30-minute predicted points of <device_id> on a map.
 
 * `/dev/csv/`: Return device_data in CSV format. _Warning: Can get pretty large!_
 
@@ -26,6 +31,3 @@ The colors of route points are based on the detected activity as follows:
 
 * `/dev/csv/waypoints`: Return the waypoints database (id, longitude, latitude) in CSV format.
 
-Prefix all commands with `http://address.of.server`.
-
-The server commands used exclusively by the mobile client are excluded from the list.
