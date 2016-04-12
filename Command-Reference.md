@@ -25,6 +25,8 @@ The colors of route points are based on the detected activity as follows:
 
 * `/dev/predict/<device_id>`: Show the 5-, 15- and 30-minute predicted points of <device_id> on a map.
 
+* `/dev/waypoints`: Show all waypoints on the map.
+
 * `/dev/csv/`: Return device_data in CSV format. _Warning: Can get pretty large!_
 
 * `/dev/csv/<page>`: Return the specified <page> (number) of the device_data in CSV format.
