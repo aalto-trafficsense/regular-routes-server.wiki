@@ -60,3 +60,9 @@ Used in prediction (do not insert a version number!).
 ### geopy
 Used in prediction (1.11.0).
 
+## External information services
+
+### gtfs-realtime-bindings
+
+Interpret HRT realtime information through the digitransit API. Initially used v. 0.0.4.
+
