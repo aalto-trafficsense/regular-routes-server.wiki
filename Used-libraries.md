@@ -64,5 +64,8 @@ Used in prediction (1.11.0).
 
 ### gtfs-realtime-bindings
 
-Interpret HRT realtime information through the digitransit API. Initially used v. 0.0.4.
+Interpret HRT realtime information through the digitransit API. Sent as gtfs realtime protocol buffers. Initially used v. 0.0.4.
 
+### OWSLib
+
+Parse the WFS responses on weather requests from Finnish Meteorology Institute (FMI) API. Unique but permitting [licence](https://geopython.github.io/OWSLib/#license). Initially used v. 0.13.0
