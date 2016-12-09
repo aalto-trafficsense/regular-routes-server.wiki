@@ -1,5 +1,5 @@
-### apscheduler
-Used for fetching mass transit data from the HSL API and for running the daily filtering and user statistics.
+### [APScheduler](https://pypi.python.org/pypi/APScheduler)
+Used for fetching information on traffic situation, public transportation (live positions and alerts) and weather as well as for running daily filtering and statistics tasks. MIT license.
 
 ### svgwrite
 Used for SVG generation for energy certificate.
