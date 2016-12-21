@@ -74,3 +74,9 @@ Interpret HRT realtime information through the digitransit API. Sent as gtfs rea
 ### [OWSLib](https://pypi.python.org/pypi/OWSLib/0.13.0)
 
 Parse the WFS responses on weather requests from Finnish Meteorology Institute (FMI) API. Unique but permitting [licence](https://geopython.github.io/OWSLib/#license). Initially used v. 0.13.0
+
+## Participation cancellation email
+
+### [yagmail](https://pypi.python.org/pypi/yagmail/0.5.149)
+
+Send an email message to maintainers when a user requests to cancel participation. [MIT license](https://opensource.org/licenses/MIT).
