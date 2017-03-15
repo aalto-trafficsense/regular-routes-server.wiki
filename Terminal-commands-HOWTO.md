@@ -2,13 +2,21 @@
 
 How to view logs?
 
-    less /var/log/upstart/regularroutes-api.log
-    less /var/log/upstart/regularroutes-site.log
-    less /var/log/upstart/regularroutes-scheduler.log
-    less /var/log/upstart/regularroutes-dev.log
     less /var/log/nginx/error.log
     less /var/log/nginx/access.log
     less /var/log/postgresql/postgresql-9.4-main.log
+
+In older installations services run under `upstart` with logs found as follows:
+
+    less /var/log/upstart/regularroutes-api.log
+    less /var/log/upstart/regularroutes-site.log
+    less /var/log/upstart/regularroutes-scheduler.log
+
+In newer installations services have migrated to `systemd`. Logs are mixed in `/var/log/syslog`, but can be separated with `journalctl`:
+
+    journalctl --unit regularroutes-api
+    journalctl --unit regularroutes-site
+    journalctl --unit regularroutes-scheduler
 
 ### Database related
 
