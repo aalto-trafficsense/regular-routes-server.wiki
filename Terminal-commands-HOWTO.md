@@ -56,6 +56,14 @@ How to dump the test table, move it to the development server, and restore it in
 
 > Note2: The restore-command above may not restore indexes and sequences to the table. Please check and if necessary, add the missing structures with the script from [sql_admin](https://github.com/aalto-trafficsense/regular-routes-server/tree/master/sql_admin). Please check the alternative restoration method below.
 
+Check for gaps in the captured mass transit data:
+
+    SELECT * FROM (SELECT time, LEAD(time) OVER (ORDER BY time), LEAD(time) OVER (ORDER BY time) - time dt FROM mass_transit_data) t0 WHERE dt > INTERVAL '1min';
+
+Dump a batch of mass transit data directly into a compressed file:
+
+    $ psql -h localhost -U regularroutes -d regularroutes -c "COPY (SELECT * FROM mass_transit_data WHERE time >= '2017-04-01' AND time < '2017-05-01') TO stdout" | cut -f2- | bzip2 > mass_transit_data_2017-04.bz2
+
 How to copy test data back to the device_data table?
 
     INSERT INTO device_data SELECT * FROM test
