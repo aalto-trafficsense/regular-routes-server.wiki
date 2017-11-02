@@ -29,6 +29,12 @@ What is the DB password?
 * should be found in the regularroutes-xxxx.json files on the server
 * [TrafficSense project participants: a copy of the regularroutes.json-file is also on the project drive]
 
+How to set the timezone for the user?
+
+    ALTER USER regularroutes SET timezone='Europe/Helsinki' ;
+
+(Note: Takes effect at the next login to the psql system. 'SET timezone...' is immediate, but not persistent.)
+
 How to check table schema?
 
     \d device_data
