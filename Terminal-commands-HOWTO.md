@@ -22,7 +22,7 @@ In newer installations services have migrated to `systemd`. Logs are mixed in `/
 
 How to run an interactive psql client?
 
-    psql -h 127.0.0.1 -U regularroutes -W -d regularroutes
+    psql -h 127.0.0.1 -U regularroutes -d regularroutes
 
 What is the DB password?
 * originally generated during server (devops) setup
