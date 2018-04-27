@@ -1,3 +1,5 @@
+_Obsolete: The maintenance commands have been moved to regularroutes-scheduler and are no longer available as REST calls. The dev-server is normally not even installed. Not deleting the page yet, as there may be some links pointing to it._
+
 # Command Reference
 
 Prefix all commands with `http://address.of.server`. The server commands used exclusively by the mobile client are excluded from the list.
