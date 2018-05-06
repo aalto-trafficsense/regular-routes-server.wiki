@@ -1,14 +1,14 @@
-_Obsolete: The maintenance commands have been moved to regularroutes-scheduler and are no longer available as REST calls. The dev-server is normally not even installed. Not deleting the page yet, as there may be some links pointing to it._
+_Note: The dev-server is normally not installed._
 
 # Command Reference
 
 Prefix all commands with `http://address.of.server`. The server commands used exclusively by the mobile client are excluded from the list.
 
-The REST api commands available on the _regular-routes-server_ are:
+The REST api commands available on the _regular-routes-server_ (siteserver.py) are:
 
-* `/api/maintenance/duplicates`: Remove duplicate points from device_data. Reports the number of duplicates removed. Executed daily as a cronjob by the default installation.
+* `/maintenance/duplicates`: Remove duplicate points from device_data. Reports the number of duplicates removed.
  
-* `/api/maintenance/snapping`: Snaps new GPS points from device_data to closest waypoints. Reports the number of points snapped. Executed daily as a cronjob by the default installation.
+* `/maintenance/snapping`: Snaps new GPS points from device_data to closest waypoints. Reports the number of points snapped.
 
 Additional commands on the dev path (since Jan 7th 2016) are:
 
